@@ -1,0 +1,22 @@
+# virtual env
+env/
+venv/
+.env
+
+# dev test
+core/
+my_app/
+db.sqlite3
+manage.py
+dist/
+
+# ide configs
+.vscode/
+.idea/
+
+# caches
+__pycache__/
+payme_sdk.egg-info/
+
+.DS_Store
+build/
